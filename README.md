@@ -8,11 +8,12 @@
 AI agents can be tasked with monitoring other agents on several levels: behavior, reasoning traces, and internal thoughts of the model. The third category contains Natural Language AutoEncoders (NLAs). They convert a single activation of a large language model (LLM) into natural language output.
 NLAs are trained unsupervised with an encoder decoder pair. Recent results found worse reconstruction errors on average from deleting true claims (*for a very particular definition of true).
 
-My experiments on Qwen NLAs (7B and 27B) showed that despite an average gap, only claims in the last sentence of the explanations can be separated, and that at any chosen threshold for the reconstruction score, there's effectively no separation of the claims; the AUC is ~= 0.5.
+***My experiments on Qwen NLAs (7B and 27B) showed that despite an average gap, only claims in the last sentence of the explanations can be separated, and that at any chosen threshold for the reconstruction score, there's effectively no separation of the claims.***
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/v1793502373/lexical_client_uploads/rcyguljicpbpmk3zelpg.png)
 
 > *true here means the claim can be inferred from input text
+> 
 > **a necessary proxy for "model thoughts"   
 
 ## Experiments
@@ -25,9 +26,6 @@ They were split into claims, and labeled. I manually annotated 20 randomized tex
 The scores were measured for each claim's individual deletion from the explanation.
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/v1793501250/lexical_client_uploads/vr3pf5hhcghzy0ktutxc.png)
-
-AUROC tells us how well the FVE separate the claims; for a random pair of true and false claim, the probability that the true claim has a larger FVE drop.
-
 
 | model                 | mean drop, true / false (pp) | AUROC (95% CI)       |
 | --------------------- | ---------------------------- | -------------------- |
