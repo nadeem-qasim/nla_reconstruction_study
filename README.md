@@ -41,3 +41,7 @@ The average reconstruction score drop by location of the claim:
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/v1793501657/lexical_client_uploads/goa4lavrondfvjmkzha5.png)
 
 The results are limited by model family and size, dataset distribution, and variety of token-sites the activation is picked from.
+
+## Author
+
+[Qasim Nadeem](https://nadeem-qasim.github.io/)
