@@ -1,7 +1,7 @@
 # How reliable are these natural language explanations of LLM activations? 
 
 
-***NOTE: A 12-hour research sprint; results limited by the data distribution and model families tested.***
+***NOTE: This is a 12-hour research sprint, and the results are limited by the data distributions and model families tested.***
 
 ## Abstract
 
