@@ -1,4 +1,5 @@
-# How reliable are these natural language explanations of LLM activations? 
+#  Is this really what the LLM's *thinking*?
+## On the reliability of natural language explanations of LLM activations 
 
 
 ***NOTE: This is a 12-hour research sprint. The results are limited by the data distributions and model families tested.***
@@ -9,7 +10,7 @@ We can monitor AI agents on several levels: behavior, reasoning traces, and *int
 
 NLAs are trained unsupervised with an encoder decoder pair. Recent results found worse reconstruction errors on average from deleting true claims (*for a very particular definition of true).
 
-***My experiments on Qwen NLAs (7B and 27B) showed that despite an average gap, only claims in the last sentence of the explanations can be separated, and otherwise at any chosen threshold for the reconstruction score, there's effectively no separation of the claims.***
+***My experiments on Qwen NLAs (7B and 27B) showed that despite an average gap between *true* claims and *false* claims, only claims in the last sentence of the explanations can be separated, and otherwise at any chosen threshold for the reconstruction score, there's effectively no separation of the claims.***
 
 ![](https://res.cloudinary.com/lesswrong-2-0/image/upload/v1793502373/lexical_client_uploads/rcyguljicpbpmk3zelpg.png)
 
